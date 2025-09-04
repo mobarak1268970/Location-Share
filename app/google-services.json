@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "418430117047",
+    "project_id": "location-share-14bd3",
+    "storage_bucket": "location-share-14bd3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:418430117047:android:6603a7e3a58e0de9d2d932",
+        "android_client_info": {
+          "package_name": "com.example.locationshare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkapmxMYqfP5YU6IK3KWpHSabr0LcnjA0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
